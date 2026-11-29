@@ -7,7 +7,7 @@ appear as small pixel-art characters in an isometric 3D office. One room per pro
 per agent. Working agents type at their desk, idle ones wander to the café, agents that need you
 are highlighted. Plain Three.js, one self-contained HTML file, no network access, no server code.
 
-[![Watch the 22 s presentation video](docs/video-poster.jpg)](RELEASE_URL_A_REMPLACER)
+[![Watch the 22 s presentation video](docs/video-poster.jpg)](https://github.com/T4nguy01/agents-view-world/releases/download/v1.0.0/agents-view-world-pub-v6b-H-presenterator.mp4)
 
 *(22 s video, hosted as a release asset: the repository history stays light.)*
 
