@@ -7,6 +7,12 @@ appear as small pixel-art characters in an isometric 3D office. One room per pro
 per agent. Working agents type at their desk, idle ones wander to the café, agents that need you
 are highlighted. Plain Three.js, one self-contained HTML file, no network access, no server code.
 
+[![Watch the 22 s presentation video](docs/video-poster.jpg)](RELEASE_URL_A_REMPLACER)
+
+*(22 s video, hosted as a release asset: the repository history stays light.)*
+
+Video music: "Presenterator" by Kevin MacLeod ([incompetech.com](https://incompetech.com)), licensed under [Creative Commons: By Attribution 4.0](http://creativecommons.org/licenses/by/4.0/) (cut and faded). Sound effects: CC0 (Freesound). The code stays under the MIT license.
+
 | | |
 |---|---|
 | ![Overview](docs/screenshot-1-overview.png) | ![Light and dark](docs/screenshot-2-light.png) |
